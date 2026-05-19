@@ -17,11 +17,14 @@
     <FileEntry Name="BP_Number.dat" Filter="2" />
     <FileEntry Name="PremiseNumber.dat" Filter="2" />
     <FileEntry Name="Username.dat" Filter="2" />
+    <FileEntry Name="ScriptVcsSettings.xml" Filter="2" />
     <FileEntry Name="p_starttime.dat" Filter="2" />
+    <FileEntry Name=".gitignore" Filter="1" />
     <FileEntry Name="Bookmarks.xml" Filter="1" />
     <FileEntry Name="Breakpoints.xml" Filter="1" />
     <FileEntry Name="SC02_Create Notification_Gas MoveIn.prm.bak" Filter="1" />
     <FileEntry Name="ScriptUploadMetadata.xml" Filter="1" />
     <FileEntry Name="UserTasks.xml" Filter="1" />
+    <FileEntry Name=".git\" Filter="1" />
   </GeneralFiles>
 </VugenScriptMetadata>

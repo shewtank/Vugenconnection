@@ -41,7 +41,7 @@ Action()
 
 	lr_start_transaction("SC02_CreateNotificationGasMove_in_T01_launch");
 
-	web_reg_find("Text=Logon", 
+	web_reg_find("Text=Logon1", 
 		LAST);
 
 	web_add_header("Purpose", 
